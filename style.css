@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Garamond';
-  src: url('../assets/font/EB_Garamond/EBGaramond-VariableFont_wght.ttf');
+  src: url('assets/font/EB_Garamond/EBGaramond-VariableFont_wght.ttf');
 
 }
 
@@ -10,13 +10,15 @@ body {
   background-position: left;
   font-size: 18px;
   margin: 0;
+    background-image: url('assets/noise.png');
 }
 .aspect-ratio {
   min-height: 100vh;
+}
+.main-text{
   display: flex;
   justify-content: center;
   align-items: center;
-  background-image: url('assets/noise.png');
 }
 .position {
   position: fixed;
@@ -24,7 +26,7 @@ body {
   transform: translate(-50%, -50%);
 }
 .box {
-  width: clamp(220px, 25vw, 500px);
+  width: clamp(23vw, 70vw, 23vw);
   aspect-ratio: 9 / 16;
   background-color: rgba(255, 0, 0, 0.2);
   display: flex;
@@ -173,4 +175,11 @@ a:hover {
   color:yellow;
 
 
+}
+.bottom-right{
+  /* bottom: 0%; */
+  writing-mode:horizontal-tb;
+  font-size:clamp(2em, 4em, 6em); 
+  letter-spacing: -0.4rem;
+  padding-right:10px;
 }

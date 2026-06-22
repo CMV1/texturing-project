@@ -1,0 +1,100 @@
+@font-face {
+	font-family: 'Garamond';
+	src: url('assets/font/EB_Garamond/EBGaramond-VariableFont_wght.ttf');
+}
+
+body {
+	font-size: 1.25em;
+	overflow: hidden;
+	background-image: url("assets/bg2.png");
+}
+
+a {
+	text-decoration: transparent;
+	color:white;
+}
+
+a:hover {
+	color: red;
+	background-color: transparent;
+}
+
+.boldText {
+	font-weight: 1000;
+	font-size: 4vw;
+	letter-spacing: -0.10em;
+	font-family: Arial, Helvetica, sans-serif;
+	text-transform: uppercase;
+	color: white;
+}
+
+.subtext {
+	font-family: Garamond;
+	color: white;
+	text-align: justify;
+}
+
+#page {
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#content {
+	display: grid;
+	grid-template-areas:
+	"title . ."
+	"box website skills"
+	". website skills";
+}
+
+#content > #title {
+	grid-area: title;
+}
+
+#content > #box {
+	grid-area: box;
+}
+
+#content > #website {
+	grid-area: website;
+}
+
+#content > #skills {
+	grid-area: skills;
+}
+
+#eyes {
+	max-width: 100%;
+	height: auto;
+}
+
+#box {
+	width: 20vw;
+	height: 10vw;
+	background-color: rgba(255, 0, 0, 0.2);
+	display: block;
+	justify-content: center;  
+}
+
+#website {
+	line-height: .9; 
+	margin-top: 10%; 
+	font-size: 100px;
+	writing-mode: sideways-lr;
+}
+
+#skills {
+	color: white;
+}
+
+#skillsYellow {
+	color: yellow;
+}
+

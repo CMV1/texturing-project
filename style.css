@@ -9,6 +9,12 @@ body {
 	background-image: url('assets/noise.png');
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
 a {
 	text-decoration: transparent;
 	color:white;
@@ -50,15 +56,50 @@ a:hover {
 	grid-area: webring;
 }
 
-
-#content {
-	display: flex;
-	flex-direction: row;
-	justify-content: center;
-	align-items: center;
-	height: 100%;
-	width: 100%;
+.wordmark,
+.site-header nav a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.075em;
+    text-decoration: none;
+    text-transform: uppercase;
+	width: min(100% - 2rem, 1180px);
 }
+.wordmark { font-size: clamp(1.25rem, 3vw, 2rem); }
+
+
+/* Desktop*/
+#content {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+	#title {
+		font-size: clamp(2.5rem, 8vw, 6rem);
+	}
+
+	/* Tablet */
+	@media (max-width: 768px) {
+		#content {
+			gap: 1rem;
+			padding: 1.5rem;
+		}
+	}
+
+	/* Phone */
+	@media (max-width: 480px) {
+		#content {
+			flex-direction: column;
+			padding: 1rem;
+		}
+
+		#title {
+			font-size: clamp(2rem, 10vw, 3.5rem);
+			text-align: center;
+		}
+	}
 
 #box {
 	height: 40vw;
@@ -80,6 +121,8 @@ a:hover {
 	font-family: Garamond;
 	color: white;
 	text-align: justify;
+	transform: scaleY(0.6);
+	 width: 80%;	
 }
 
 .boldText {
@@ -90,14 +133,10 @@ a:hover {
 	color: white;
 }
 
-#title {
-	font-size: 3.5vw;
-	writing-mode: horizontal-tb;
-	position: fixed;
-	top: 0;
-	left: 0;
-	margin-left: 1vw;
-}
+/* #title {
+    font-size: clamp(2.5rem, 8vw, 6.25rem);
+    width: min(100%, 800px);
+} */
 
 #webring {
 	font-size: 3.5vw;
@@ -109,19 +148,21 @@ a:hover {
 }
 
 #webringLeft {
-	font-size: 5vw;
+	font-size: 9vw;
 	writing-mode: sideways-lr;
+	padding-bottom: 30px;
 }
 
 #webringRight {
-	font-size: 5vw;
+	font-size: 9vw;
 	writing-mode: sideways-rl;
 }
 
 
 
 
-.underbox{
-	margin-top: 11vw;
+#underbox{
+	margin-top: 40%;
 	width: 1vw;
+	padding-left:94%;
 }

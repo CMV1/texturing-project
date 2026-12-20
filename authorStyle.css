@@ -29,9 +29,15 @@ a:hover {
 }
 
 .subtext {
-	font-family: Garamond;
-	color: white;
-	text-align: justify;
+    font-family: Garamond, serif;
+    color: white;
+    text-align: justify;
+
+    font-size: clamp(0.75rem, 1.2vw, 1.1rem);
+    line-height: 1.4;
+
+    padding: 0.5rem;
+    overflow-wrap: break-word;
 }
 
 #page {
@@ -76,11 +82,18 @@ a:hover {
 }
 
 #box {
-	width: 20vw;
-	height: 10vw;
-	background-color: rgba(255, 0, 0, 0.2);
-	display: block;
-	justify-content: center;  
+    width: clamp(250px, 25vw, 400px);
+    
+    height: auto;
+
+    box-sizing: border-box;
+
+
+    background-color: rgba(255, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 #website {
@@ -98,3 +111,23 @@ a:hover {
 	color: yellow;
 }
 
+@media (max-width: 600px) {
+
+    #box {
+        width: 90vw;
+        min-height: auto;
+        padding: 1rem;
+    }
+
+    .subtext {
+        font-size: 1rem;
+        line-height: 1.5;
+        text-align: left;
+    }
+
+    #eyes {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
